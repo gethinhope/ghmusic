@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>G.H Music · Original anime-inspired music</title>
-<meta name="description" content="G.H Music: original anime-inspired songs. Play free samples, download full songs for £1.99, on Ko-fi.">
+<title>G.H Music · Music with no limits</title>
+<meta name="description" content="G.H Music: original songs with no limits. Play free samples, download full songs for £1.99, on Ko-fi.">
 <meta property="og:title" content="G.H Music">
-<meta property="og:description" content="Original anime-inspired music. Free samples, full songs £1.99.">
+<meta property="og:description" content="Music with no limits. Free samples, full songs £1.99.">
 <meta property="og:image" content="assets/logo.png">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,9 +46,6 @@ section.band{background:var(--bg2);border-top:1px solid var(--line);border-botto
 .sec{padding-block:80px;display:flex;flex-direction:column;gap:30px}
 .head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px}
 .head p{margin:0;color:var(--mute);font-size:15px}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--dim);background:none;color:var(--gold2);font:600 14px Inter,sans-serif;cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#14110B}
 .tracks{display:flex;flex-direction:column;gap:12px}
 .track{display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
 .track.on{border-color:#8A6D2E}
@@ -63,21 +60,20 @@ section.band{background:var(--bg2);border-top:1px solid var(--line);border-botto
 .wave i.lit{background:var(--gold)}
 .buy{min-height:44px;min-width:110px;padding:0 18px;font-size:13px}
 .empty{padding:28px;border:1px dashed var(--dim);border-radius:16px;text-align:center;color:var(--soft)}
-.bundle{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding:24px 26px;border:1px solid #8A6D2E;border-radius:20px;background:#1A160E}
-.about{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding-top:80px}
+.about{display:flex;justify-content:center;padding-top:80px}
 .about img{width:240px;height:240px}
-.about .t{flex:999 1 460px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.about .t{max-width:760px;display:flex;flex-direction:column;gap:16px;text-align:center;align-items:center}
 .about p{margin:0;font-size:18px;line-height:1.7;color:var(--soft)}
 .center{text-align:center;align-items:center}
 footer{border-top:1px solid var(--line)}
 .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding-block:32px 110px;font-size:14px;color:var(--mute)}
 .foot nav{display:flex;flex-wrap:wrap;gap:22px}
-#bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid #8A6D2E;transform:translateY(110%);transition:transform .25s}
-#bar.show{transform:none}
+#bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid #8A6D2E;transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+#bar.show{transform:none;visibility:visible}
 #bar .in{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:12px 24px;max-width:1200px;margin:0 auto}
 #bar .prog{flex:2 1 160px;height:4px;border-radius:2px;background:#2E2717}
 #bar .prog div{height:4px;border-radius:2px;background:var(--gold);width:0}
-@media (max-width:600px){.wave,.num,.dur{display:none}.track .info{flex:1 1 0}.track .buy{min-width:0;padding:0 14px}.hero{padding-block:48px 56px}.sec{padding-block:56px}}
+@media (max-width:600px){.nav nav a:not(.btn){display:none}.nav nav .btn{min-height:40px;padding:0 14px;font-size:12px}.brand span{font-size:18px}.hero .logo{order:-1;flex:0 0 auto;justify-content:flex-start}.hero .logo img{width:120px}.hero{gap:28px}.wave,.num,.dur{display:none}.track .info{flex:1 1 0}.track .buy{min-width:0;padding:0 14px}.hero{padding-block:48px 56px}.sec{padding-block:56px}}
 </style>
 </head>
 <body>
@@ -88,7 +84,6 @@ footer{border-top:1px solid var(--line)}
   For each song:
     title  : song name
     tag    : short description shown under the title
-    mood   : one of Hype, Battle, Emotional, Chill
     sample : the 30-second sample file, put inside the "samples" folder
     buy    : the Ko-fi shop link for that song
   ================================================================
@@ -98,16 +93,16 @@ footer{border-top:1px solid var(--line)}
   <a class="brand" href="#top"><img src="assets/logo.png" alt="G.H Music logo"><span>G.H MUSIC</span></a>
   <nav>
     <a href="#songs">Songs</a><a href="#about">About</a>
-    <a class="btn" href="https://ko-fi.com/ghmusic">Support on Ko-fi</a>
+    <a class="btn" href="https://ko-fi.com/ghmusic">Ko-fi</a>
   </nav>
 </div></header>
 
 <main id="top">
 <div class="wrap hero">
   <div class="left">
-    <span class="kicker">Anime-inspired music · Released here first</span>
+    <span class="kicker">Music with no limits · Released here first</span>
     <h1>G.H Music</h1>
-    <p>From opening-theme hype to final-episode feels. Play a free sample of every song, then download the ones you love for £1.99.</p>
+    <p>Anthems, rap battles, epic themes and late-night feels. Play a free sample of every song, then download the ones you love for £1.99.</p>
     <div class="row">
       <a class="btn solid" href="#songs">Play samples</a>
     </div>
@@ -122,29 +117,21 @@ footer{border-top:1px solid var(--line)}
 
 <section class="band" id="songs"><div class="wrap sec">
   <div class="head">
-    <div><span class="kicker">The collection</span><h2>Hear the songs</h2></div>
+    <div><span class="kicker">Free samples</span><h2>Hear the songs</h2></div>
     <p>Free 30-second samples · Full MP3 £1.99 · Instant download</p>
   </div>
-  <div class="chips" id="chips" role="group" aria-label="Filter by mood"></div>
   <div class="tracks" id="tracks"></div>
-  <div class="bundle">
-    <div><div class="serif" style="font-size:22px;color:var(--pale)">Own the full collection</div>
-    <div style="color:var(--soft);font-size:15px;margin-top:4px">Every song as an MP3, plus every new release added free.</div></div>
-    <a class="btn solid" href="https://ko-fi.com/ghmusic/shop">Get it all · £12.99</a>
-  </div>
 </div></section>
 
 <div class="wrap about" id="about">
-  <div style="flex:1 1 240px;display:flex;justify-content:center"><img src="assets/logo.png" alt=""></div>
   <div class="t">
     <span class="kicker">About</span>
-    <h2>Every great story needs a theme song</h2>
-    <p>G.H Music creates original anime-inspired tracks, from the rush of an opening battle to the quiet of the final episode. New releases arrive here first. Listen free, and own the ones you love.</p>
+    <h2>Music with no limits</h2>
+    <p>G.H Music doesn't stick to one sound. Anime-style anthems, rap battles, epic battle themes, emotional ballads, chill late-night tracks: if it hits, it gets made. Every song is original, and new releases arrive here first. Listen free, and own the ones you love.</p>
   </div>
 </div>
 
 <div class="wrap sec center" id="join" style="display:flex">
-  <img src="assets/logo.png" alt="" style="width:72px;height:72px">
   <h2>Never miss a release</h2>
   <p style="margin:0;color:var(--soft);font-size:18px">Follow G.H Music on Ko-fi and YouTube to hear about every new song.</p>
   <div class="row" style="justify-content:center">
@@ -173,7 +160,7 @@ footer{border-top:1px solid var(--line)}
 // ===== YOUR SONGS =====
 // Copy a line, fill it in, and put the sample MP3 in the "samples" folder.
 const SONGS = [
-  // { title: "Song name", tag: "Opening theme · Hype", mood: "Hype", sample: "samples/song-name.mp3", buy: "https://ko-fi.com/s/xxxxxx" },
+  // { title: "Song name", tag: "Rap battle · Hype", sample: "samples/song-name.mp3", buy: "https://ko-fi.com/s/xxxxxx" },
 ];
 // ======================
 
@@ -182,20 +169,15 @@ const PAUSE = '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true
 const ROMAN = ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX'];
 const audio = document.getElementById('audio');
 const tracksEl = document.getElementById('tracks');
-const chipsEl = document.getElementById('chips');
 const bar = document.getElementById('bar');
-let current = -1, mood = 'All';
+let current = -1;
 document.getElementById('yr').textContent = new Date().getFullYear();
 
 function bars(i){ let h=''; for(let k=0;k<40;k++){ const v=0.3+0.7*Math.abs(Math.sin(k*0.55+i*1.7)*Math.cos(k*0.21+i)); h+=`<i data-k="${k}" style="height:${Math.round(v*100)}%"></i>`;} return h; }
 
 function render(){
-  const moods = ['All','Hype','Battle','Emotional','Chill'];
-  chipsEl.innerHTML = moods.map(m=>`<button class="chip" aria-pressed="${m===mood}" data-m="${m}">${m}</button>`).join('');
-  chipsEl.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{mood=b.dataset.m;render();});
-  const list = SONGS.map((s,i)=>({...s,i})).filter(s=>mood==='All'||s.mood===mood);
+  const list = SONGS.map((s,i)=>({...s,i}));
   if(!SONGS.length){ tracksEl.innerHTML='<div class="empty">First songs dropping soon. <a href="https://ko-fi.com/ghmusic">Follow on Ko-fi</a> to hear them first.</div>'; return; }
-  if(!list.length){ tracksEl.innerHTML='<div class="empty">No '+mood.toLowerCase()+' songs yet.</div>'; return; }
   tracksEl.innerHTML = list.map(s=>`
     <div class="track${s.i===current?' on':''}" data-i="${s.i}">
       <span class="num">${ROMAN[s.i]||s.i+1}</span>
